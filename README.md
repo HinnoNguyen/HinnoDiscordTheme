@@ -1,4 +1,4 @@
-# Hinno Discord Theme (for BetterDiscord and Vencord)
+# Hinno Discord Theme 🐧 (for BetterDiscord and Vencord) 
 
 <p align="center"><img src="assets/penguin.gif" alt="A small penguin" width="320"></p>
 
