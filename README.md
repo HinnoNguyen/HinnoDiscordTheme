@@ -1,5 +1,9 @@
 # Hinno
 
+<p align="center"><img src="assets/penguin.gif" alt="A small penguin" width="320"></p>
+
+- Check out [smaller-avatars](https://github.com/HinnoNguyen/smaller-avatars) (used by this theme)
+
 Rounded [system24](https://github.com/refact0r/system24) panels in deep navy, with the Monaspace font, smaller text and an optional background picture. Everything is tinted from one base color.
 
 ![Hinno theme preview](assets/preview.jpg)
@@ -15,6 +19,12 @@ Rounded [system24](https://github.com/refact0r/system24) panels in deep navy, wi
 - Smaller text, with separate sizes for chat messages, the left column and profile bios.
 - Chat avatars shrink together with the text, using [smaller-avatars](https://github.com/HinnoNguyen/smaller-avatars).
 - A wider search bar, smaller panel labels and Discord's own loading screen.
+
+## Screenshots
+
+Direct messages, with the background picture showing between the panels (the conversation is blurred for privacy):
+
+![Hinno theme: direct messages](assets/preview-dms.jpg)
 
 ## Install
 
@@ -49,7 +59,7 @@ If Discord feels slow, set `--hinno-background` to `none` and `--hinno-panel-opa
 - Layout: [system24](https://github.com/refact0r/system24) by refact0r, built on [midnight-discord](https://github.com/refact0r/midnight-discord), also by refact0r.
 - Avatars: [smaller-avatars](https://github.com/HinnoNguyen/smaller-avatars).
 - Font: [Monaspace](https://monaspace.githubnext.com) by GitHub Next (SIL Open Font License), served by jsDelivr.
-- Background art in the screenshot: by [kazari_tayu](https://x.com/kazari_tayu/status/1684955355540037632). The artwork is not included in this repository, and all rights belong to the artist.
+- Background art in the screenshots: by [kazari_tayu](https://x.com/kazari_tayu/status/1684955355540037632). The artwork is not included in this repository, and all rights belong to the artist.
 
 ## License
 

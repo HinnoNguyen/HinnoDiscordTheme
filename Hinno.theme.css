@@ -245,6 +245,43 @@ body {
     --ascii-loader: off;        /* Discord's own loading screen, not system24's ASCII one */
 }
 
+/* Server list (the "nav" panel): Discord paints the list inside it (tree)
+   with a solid, square-cornered app-frame color when a client theme is
+   active. system24 lets the panel overflow (for its label), so nothing
+   clips it, and it hides the rounded panel. Clear it, and keep the panel's
+   own see-through color when Discord's "guild-bg" refresh is on. */
+.guilds_pog62O .tree_5dqHTG {
+    background: none !important;
+}
+.refresh-fast-follow-guild-bg .wrapper_5dqHTG.guilds_pog62O {
+    background-color: var(--background-base-lower);
+}
+
+/* Server list: no scrollbar (the mouse wheel still scrolls). Discord's thin
+   one appears on hover as a square strip that sticks into the rounded
+   corner of the panel. */
+.guilds_pog62O .scroller_5dqHTG {
+    scrollbar-width: none !important;
+}
+.guilds_pog62O .scroller_5dqHTG::-webkit-scrollbar {
+    display: none !important;
+}
+
+/* Server list: the marker left of each server (dot = unread, taller on
+   hover, tallest = selected). midnight floats it in the gap as a bright
+   white bar; make it shorter and softer, and give the selected server's
+   marker the accent color so it matches its highlighted icon. */
+.item__o8_Xq {
+    background-color: var(--text-4) !important;
+}
+.item__o8_Xq.hovered__o8_Xq {
+    height: 12px !important;
+}
+.item__o8_Xq.selected__o8_Xq {
+    height: 24px !important;
+    background-color: var(--hinno-accent) !important;
+}
+
 
 /*
 ==> 2. Background picture <==
@@ -401,7 +438,7 @@ html {
 }
 
 /* Panel labels (nav, channels, chat ...): smaller than system24's 16px,
-   still sitting on the panel's top border */
+   still sitting on the panel's top border, on a rounded (pill) background */
 .guilds_pog62O,
 .panels_pog62O,
 .sidebarList_pog62O,
@@ -419,6 +456,8 @@ html {
         font-size: var(--hinno-label-size) !important;
         line-height: 1 !important;
         top: calc(var(--hinno-label-size) / -2) !important;
+        padding: 0 6px !important;
+        border-radius: calc(var(--hinno-label-size) / 2) !important;
     }
 }
 
