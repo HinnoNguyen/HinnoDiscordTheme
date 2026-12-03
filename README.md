@@ -1,4 +1,4 @@
-# Hinno
+# Hinno Discord Theme (for BetterDiscord and Vencord)
 
 <p align="center"><img src="assets/penguin.gif" alt="A small penguin" width="320"></p>
 
@@ -8,7 +8,7 @@ Rounded [system24](https://github.com/refact0r/system24) panels in deep navy, wi
 
 ![Hinno theme preview](assets/preview.jpg)
 
-> **Classic Discord only.** Hinno is a CSS theme for the regular desktop app with [Vencord](https://vencord.dev). It does not work in **Discord Phoenix**, the new Rust desktop client: Phoenix doesn't draw its interface with CSS, so no CSS theme can style it.
+> **Classic Discord only.** Hinno is a CSS theme for the regular desktop app with [Vencord](https://vencord.dev).
 
 ## Features
 
